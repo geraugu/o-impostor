@@ -25,6 +25,7 @@ index.html            o jogo inteiro (HTML, CSS e JS)
 manifest.webmanifest  dados para instalar como app
 sw.js                 guarda o jogo no aparelho para funcionar offline
 icons/                ícones do app
+fonts/                fontes do jogo (ficam junto, sem depender da internet)
 ```
 
 Ao publicar uma versão nova, mude o valor de `CACHE` em `sw.js` para os aparelhos baixarem a atualização.
