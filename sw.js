@@ -1,7 +1,7 @@
 // Guarda o jogo no aparelho para abrir rápido e funcionar sem internet.
 // Ao publicar uma versão nova, mude o valor de CACHE para o navegador baixar tudo de novo.
-const CACHE = 'o-impostor-202612171830';
-const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'fonts/fredoka-one.woff2', 'fonts/nunito.woff2'];
+const CACHE = 'o-impostor-202612171845';
+const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => Promise.all(FILES.map((f) => c.add(f).catch(() => {})))).then(() => self.skipWaiting()));
